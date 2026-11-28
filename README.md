@@ -522,7 +522,7 @@ Obtenha sua API Key em: [https://linker.devgui.dev](https://linker.devgui.dev)
 | Envio de botões | Membro | ✅ |
 | Envio de listas | Membro | ✅ |
 | Espelhar imagem | Membro | ❌ |
-| Facebook download | Membro | ✅ |
+| Facebook download | Membro | ❌ |
 | Fake chat | Membro | ❌ |
 | Figurinha animada para GIF | Membro | ✅ |
 | Figurinha de texto animada | Membro | ✅ |
@@ -536,9 +536,9 @@ Obtenha sua API Key em: [https://linker.devgui.dev](https://linker.devgui.dev)
 | Imagem pixelada | Membro | ❌ |
 | Imagem preto/branco | Membro | ❌ |
 | Informações de um comando | Membro | ❌ |
-| Instagram download | Membro | ✅ |
+| Instagram download | Membro | ❌ |
 | Ping | Membro | ❌ |
-| Pinterest download | Membro | ✅ |
+| Pinterest download | Membro | ❌ |
 | Play áudio | Membro | ✅ |
 | Play vídeo | Membro | ✅ |
 | Renomear figurinha | Membro | ❌ |
@@ -547,16 +547,18 @@ Obtenha sua API Key em: [https://linker.devgui.dev](https://linker.devgui.dev)
 | Sticker com áudio | Membro | ❌ |
 | Sticker IA  | Membro | ✅ |
 | Sticker para imagem | Membro | ❌ |
-| TikTok audio download | Membro | ✅ |
-| TikTok video download | Membro | ✅ |
+| TikTok audio download | Membro | ❌ |
+| TikTok video download | Membro | ❌ |
 | Transcrever áudio | Membro | ✅ |
 | TTS | Membro | ✅ |
-| X/Twitter download | Membro | ✅ |
-| YT MP3 | Membro | ✅ |
-| YT MP4 | Membro | ✅ |
+| X/Twitter download | Membro | ❌ |
+| YT MP3 | Membro | ❌ |
+| YT MP4 | Membro | ❌ |
 | YT search | Membro | ✅ |
 
 Use `menu` para ver os comandos disponíveis, seus atalhos e as permissões por categoria.
+
+Os comandos de download usam o [yt-dlp](https://github.com/yt-dlp/yt-dlp), sem depender da Spider X API. Há comandos de áudio MP3 e vídeo MP4 separados para YouTube (`ytmp3`, `ytmp4`), TikTok (`tiktokmp3`, `tiktokmp4`), Instagram (`instamp3`, `instamp4`), Facebook (`facebookmp3`, `facebookmp4`), Pinterest (`pinterestmp3`, `pinterestmp4`) e X/Twitter (`twittermp3`, `twittermp4`). Cada comando aceita apenas links de sua própria plataforma. Instale o yt-dlp e deixe o executável `yt-dlp` disponível no `PATH` do processo do bot. O servidor também precisa do `ffmpeg`; os arquivos enviados têm limite de 50 MB.
 
 Use `sticker` marcando ou respondendo a uma imagem ou vídeo para receber duas versões (ajustada e cortada). Use `stickerfit`, `stickercrop` ou `stickerstretch` para escolher o enquadramento.
 
